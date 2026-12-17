@@ -6,6 +6,16 @@ historique d'interventions et archivage de PDF.
 Auto-hébergée sur **un seul Mac**. Elle démarre à l'ouverture de session,
 n'écoute que sur `127.0.0.1`, et les données ne quittent jamais la machine.
 
+## Aperçu
+
+Captures du jeu d'essai (`priv/repo/seeds.exs`), données fictives.
+
+![Liste des clients et de leurs véhicules](docs/screenshots/clients.png)
+
+![Véhicules avec l'échéance du contrôle technique](docs/screenshots/vehicules.png)
+
+![Historique des interventions](docs/screenshots/interventions.png)
+
 ## Le modèle
 
 Un garagiste ne suit pas des clients, il suit des véhicules :
